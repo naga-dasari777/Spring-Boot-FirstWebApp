@@ -6,6 +6,6 @@
     <title>Index Page</title>
 </head>
 <body>
-    <a href="greet">Click Here</a>
+    <a href="greet">Click Here To See A Message</a>
 </body>
 </html>

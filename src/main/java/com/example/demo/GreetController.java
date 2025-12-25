@@ -9,7 +9,7 @@ public class GreetController {
 
     @GetMapping("/greet")
     public String greet(Model model) {
-        model.addAttribute("message", "This is my first web application.");
+        model.addAttribute("message", "This is my First Web Application.");
         return "success";
     }
 }
